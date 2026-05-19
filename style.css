@@ -1,0 +1,35 @@
+.sarlavha {
+    text-align: center;
+    background-color: #311313;
+    color: white;
+    width: 636px;
+    font-size: 64px;
+    margin: 22px auto;
+    padding: 10px;
+    margin-top: 22px;
+}
+body{
+    background-color: #2A5D5A;
+}
+
+
+
+
+.box{
+    background-color: black;
+    border: 10px solid red;
+    width: 1000px;
+    margin: auto;
+    padding: 21px  52px  21px 52px;
+}
+
+.desc{
+    background-color: #1FE8B7;
+    font-size: 24px;
+font-weight: 700;
+width: 896px;
+margin: auto;
+text-align: center;
+margin-bottom: 30px;
+padding: 54px 40px;
+}
